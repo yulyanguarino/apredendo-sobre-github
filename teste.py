@@ -7,4 +7,4 @@ while True:
     x, y = pyautogui.position()
     r, g, b = pyautogui.pixel(x, y)
     print(f"X={x} Y={y} RGB=({r},{g},{b})", end="\r")
-    time.sleep(0.1)
+    time.sleep(0.2)
